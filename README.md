@@ -39,9 +39,9 @@ The four folders are entry points. Code and specs stay where they were (`tokens/
 <link rel="stylesheet" href="design-system/tokens/tokens.css">
 ```
 
-Theme: `<html data-theme="light|dark">`; without it the page follows the system. Change variables only in `tokens/tokens.json`, then run `node tokens/build-tokens.mjs`.
+`tokens.css` loads the Halden webfonts itself. Theme: `<html data-theme="light|dark">`; without it the page follows the system. Change variables only in `tokens/tokens.json`, then run `node tokens/build-tokens.mjs`.
 
-Changes go through pull requests and CI; the author approves and tags releases. See [`GOVERNANCE.md`](GOVERNANCE.md). Current versions: SPEC 1.6, COMPONENTS 1.1, HMI icon spec 1.2, HMI color tokens 1.0. History and reasons live in [`DECISIONS.md`](DECISIONS.md).
+Changes go through pull requests and CI; the author approves and tags releases. See [`GOVERNANCE.md`](GOVERNANCE.md). Current versions: SPEC 1.7, COMPONENTS 1.1, HMI icon spec 1.2, HMI color tokens 1.0. History and reasons live in [`DECISIONS.md`](DECISIONS.md).
 
 ---
 
@@ -80,6 +80,6 @@ Changes go through pull requests and CI; the author approves and tags releases. 
 <link rel="stylesheet" href="design-system/tokens/tokens.css">
 ```
 
-主题：`<html data-theme="light|dark">`，不写时跟随系统。改变量只改 `tokens/tokens.json`，再运行 `node tokens/build-tokens.mjs`。
+`tokens.css` 会自己加载 Halden 网页字体。主题：`<html data-theme="light|dark">`，不写时跟随系统。改变量只改 `tokens/tokens.json`，再运行 `node tokens/build-tokens.mjs`。
 
-改动一律走 PR 和 CI，由作者批准、打版本标签，见 [`GOVERNANCE.md`](GOVERNANCE.md)。当前版本：SPEC 1.6、COMPONENTS 1.1、车机图标规范 1.2、车机颜色 token 1.0。为什么这样定、取代了什么，见 [`DECISIONS.md`](DECISIONS.md)。
+改动一律走 PR 和 CI，由作者批准、打版本标签，见 [`GOVERNANCE.md`](GOVERNANCE.md)。当前版本：SPEC 1.7、COMPONENTS 1.1、车机图标规范 1.2、车机颜色 token 1.0。为什么这样定、取代了什么，见 [`DECISIONS.md`](DECISIONS.md)。

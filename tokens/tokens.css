@@ -1,4 +1,6 @@
 /* GENERATED from tokens.json by build-tokens.mjs. Do not edit by hand. */
+/* Halden webfonts (Latin plus the 1,200 most used Chinese characters). Full Chinese: add https://paxton0209.github.io/halden/fonts-sc.css */
+@import url("https://paxton0209.github.io/halden/fonts.css");
 /* :root is the default; any element with data-theme switches its subtree. */
 :root,[data-theme=light]{
   --ds-color-canvas:#F3F3F3;
@@ -56,9 +58,9 @@
   --ds-size-panel-narrow:208px;
   --ds-size-col-read:640px;
   --ds-size-col-grid:960px;
-  --ds-font-family:Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --ds-font-family:Halden, "Halden SC", Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
   --ds-font-mono:ui-monospace, SFMono-Regular, Menlo, monospace;
-  --ds-font-features:"cv11","ss01";
+  --ds-font-features:"calt" 1, "kern" 1;
   --ds-font-tracking:0em;
   --ds-text-ui-title:500 12px/16px var(--ds-font-family);
   --ds-text-ui-caption:400 12px/16px var(--ds-font-family);

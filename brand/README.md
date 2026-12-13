@@ -66,7 +66,7 @@ Multi-color 3D gradients and glowing marks · portrait marketing and testimonial
 | P mark from the China avatar | Confirmed by the author, 2026-12-13; flat SVG is a trace, pending source file |
 | Portrait photo as overseas avatar | Confirmed by the author, 2026-12-13 |
 | Diffuse, restrained background allowed | Confirmed by the author, 2026-12-13 |
-| Halden replaces Inter in `--ds-font-family` | Pending: changes product rendering, needs a MINOR release |
+| Halden replaces Inter in `--ds-font-family` | Confirmed by the author, 2026-12-13 (D-116, SPEC 1.7) |
 
 ---
 
@@ -132,4 +132,4 @@ Multi-color 3D gradients and glowing marks · portrait marketing and testimonial
 | 标志用国内头像的 P | 作者确认，2026-12-13；平面 SVG 为描摹稿，待原文件 |
 | 海外头像用本人照片 | 作者确认，2026-12-13 |
 | 可以用克制的弥散背景 | 作者确认，2026-12-13 |
-| `--ds-font-family` 从 Inter 换成 Halden | 待定：会改变产品渲染，需要单独发一个 MINOR 版本 |
+| `--ds-font-family` 从 Inter 换成 Halden | 作者确认，2026-12-13（D-116，SPEC 1.7） |

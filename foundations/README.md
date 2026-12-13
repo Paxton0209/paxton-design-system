@@ -39,7 +39,7 @@ Halden is the brand typeface: Latin, figures and Simplified Chinese in one famil
 - Hierarchy comes from ink at 100, 70 and 45 percent first, then weight. Letter spacing is always 0.
 - Changing numbers (speed, time, progress) use tabular figures.
 
-The web token `--ds-font-family` still reads Inter (SPEC §5). Switching it to Halden is pending; see [`brand/README.md`](../brand/README.md#status).
+The web token `--ds-font-family` is Halden, falling back to Halden SC and Inter (D-116). Features are `"calt" 1, "kern" 1`; do not turn on Inter's `cv11` or `ss01`, which in Halden switch to a double-storey a and round-tailed 6 and 9.
 
 ### Canvases
 
@@ -87,7 +87,7 @@ Halden 是品牌字体：拉丁、数字和简体中文在一个字族里，带 
 - 层级先靠墨色 100%、70%、45%，再靠字重。字距永远为 0。
 - 会变的数字（车速、时间、进度）用等宽数字。
 
-网页 token `--ds-font-family` 目前还是 Inter（SPEC 第 5 节），换成 Halden 待定，见 [`brand/README.md`](../brand/README.md#状态)。
+网页 token `--ds-font-family` 是 Halden，回退 Halden SC 和 Inter（D-116）。字形开关用 `"calt" 1, "kern" 1`；不要开 Inter 的 `cv11`、`ss01`，它们在 Halden 里会换成双层 a 和圆尾 6、9。
 
 ### 画布
 

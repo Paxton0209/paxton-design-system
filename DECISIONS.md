@@ -267,6 +267,15 @@ D-97 至 D-100 更新当前 Figma 的字体、颜色和资产保留策略；旧 
 | D-111 | 车机颜色 token 分两层：Primitives（原色，一个模式）和 Color（语义，Light / Dark），语义值全部引用原色，组件只绑语义。集合名不加 HMI 前缀；HMI / v0.1 改名为 Color，变量 ID 不变。删除无绑定的 DS / * 和 Cockpit / * 旧集合、重复的 ink 和参考稿取色 source/sidebar/* | 作者选“两层：原色 + 语义”“先迁移再删”，并说“旧的可以都删了，我们用新的”“不需要加 HMI” | 已定 |
 | D-112 | text/3 只用于 24 及以上的字和图标，20 号说明文字一律用 text/2；模式在 Figma 叫 Light / Dark，文档写作日（Light）、夜（Dark） | 作者同意 | 已定 |
 
+## 品牌层与字体（2026-12-13）
+
+| 编号 | 决定 | 依据 | 状态 |
+| --- | --- | --- | --- |
+| D-113 | 仓库按品牌、基础、网页组件、车机组件四层组织；新增 `brand/`、`foundations/`、`web/`、`hmi/` 四个入口，只做索引，现有文件和路径不动；README 改为中英双语 | 作者 12-13 要求整理设计系统、文档出中英两版；产品以子模块锁定路径，外部也有链接指向 `icons/` | Claude 定，可推翻 |
+| D-114 | 品牌：P 标志（取自国内头像），海外名 Paxton Yao、国内名 Parker，同一平台只用一个；海外头像用本人照片；品牌物料只用墨色和灰阶；背景可用一层克制的弥散光 | 作者 12-13 逐条确认；平面 P 为描摹稿，待原文件替换 | 已定 |
+| D-115 | 车机以 hmi-design-kit（1920 × 1200）为准；本仓库的 `color/`、`icons/` 规范继续有效；SPEC 第 13 节保留为早期 1600 × 1000 记录，冲突时以 hmi-design-kit 为准 | hmi-design-kit 与 Figma Guideline、UI-UX Library 是最新车机来源 | Claude 定，可推翻 |
+| D-116 | 网页字体从 Inter 换成 Halden（回退 Halden SC、Inter）；字形开关从 Inter 的 `"cv11","ss01"` 改为 `"calt" 1, "kern" 1`，因为这两个开关在 Halden 里会换成双层 a 和圆尾 6、9；`tokens.css` 开头引入 Halden 网页字体 | 作者 12-13「字体可以换」 | 已定 |
+
 ## 发版记录
 
 - 11-04 10:45 DriveScene be0f56d（父提交 c1c05ee，保留 Junction 帧同步修复）：v5 样式、D-01 至 D-06、D-14、D-24。523 测试通过，Pages 部署成功，线上 8 个文件与发布工作树逐字节一致（Codex RELEASE.md）。

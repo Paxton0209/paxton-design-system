@@ -18,7 +18,7 @@ const walk=(node,path)=>{
 };
 walk(t,[]);
 const compat=[
- ' /* v1 names kept as aliases so existing pages keep working */',
+ '  /* v1 names kept as aliases so existing pages keep working */',
  '  --ds-canvas:var(--ds-color-canvas);--ds-surface:var(--ds-color-track);--ds-ink:var(--ds-color-text-1);',
  '  --ds-grey:var(--ds-color-text-2);--ds-grey-on-surface:var(--ds-color-text-2);--ds-line:var(--ds-color-line);',
  '  --ds-font:var(--ds-font-family);--ds-w-regular:400;--ds-w-medium:500;',
