@@ -18,13 +18,15 @@ const walk=(node,path)=>{
 };
 walk(t,[]);
 const compat=[
- '  /* v1 names kept as aliases so existing pages keep working */',
+ ' /* v1 names kept as aliases so existing pages keep working */',
  '  --ds-canvas:var(--ds-color-canvas);--ds-surface:var(--ds-color-track);--ds-ink:var(--ds-color-text-1);',
  '  --ds-grey:var(--ds-color-text-2);--ds-grey-on-surface:var(--ds-color-text-2);--ds-line:var(--ds-color-line);',
  '  --ds-font:var(--ds-font-family);--ds-w-regular:400;--ds-w-medium:500;',
  '  --ds-text-h1:var(--ds-text-heading);--ds-text-h2:var(--ds-text-title);',
 ];
 const css=`/* GENERATED from tokens.json by build-tokens.mjs. Do not edit by hand. */
+/* Halden webfonts (Latin plus the 1,200 most used Chinese characters). Full Chinese: add https://paxton0209.github.io/halden/fonts-sc.css */
+@import url("https://paxton0209.github.io/halden/fonts.css");
 /* :root is the default; any element with data-theme switches its subtree. */
 :root,[data-theme=light]{
 ${light.join('\n')}
