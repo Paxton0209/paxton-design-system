@@ -1,4 +1,3 @@
-@font-face { font-family:Inter; src:url("assets/inter-variable.woff2") format("woff2"); font-weight:100 900; font-display:swap; /* ds-allow: variable font source supports all token weights */ }
 html { background:var(--ds-color-canvas); color:var(--ds-color-text-1); font:var(--ds-text-body); }
 body { margin:0; }
 * { box-sizing:border-box; }
