@@ -25,6 +25,8 @@ const compat=[
  '  --ds-text-h1:var(--ds-text-heading);--ds-text-h2:var(--ds-text-title);',
 ];
 const css=`/* GENERATED from tokens.json by build-tokens.mjs. Do not edit by hand. */
+/* Halden webfonts (Latin plus the 1,200 most used Chinese characters). Full Chinese: add https://paxton0209.github.io/halden/fonts-sc.css */
+@import url("https://paxton0209.github.io/halden/fonts.css");
 /* :root is the default; any element with data-theme switches its subtree. */
 :root,[data-theme=light]{
 ${light.join('\n')}
