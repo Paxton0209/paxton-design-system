@@ -266,6 +266,7 @@ D-97 至 D-100 更新当前 Figma 的字体、颜色和资产保留策略；旧 
 | D-110 | 车机强调色改为苹果系统蓝：日 #007AFF，夜 #0A84FF；地图路线和定位点箭头用同一组蓝。网页强调色保持 #1471D6 | 作者选“苹果系统蓝”，并同意网页不换 | 已定，取代车机部分的 D-78 |
 | D-111 | 车机颜色 token 分两层：Primitives（原色，一个模式）和 Color（语义，Light / Dark），语义值全部引用原色，组件只绑语义。集合名不加 HMI 前缀；HMI / v0.1 改名为 Color，变量 ID 不变。删除无绑定的 DS / * 和 Cockpit / * 旧集合、重复的 ink 和参考稿取色 source/sidebar/* | 作者选“两层：原色 + 语义”“先迁移再删”，并说“旧的可以都删了，我们用新的”“不需要加 HMI” | 已定 |
 | D-112 | text/3 只用于 24 及以上的字和图标，20 号说明文字一律用 text/2；模式在 Figma 叫 Light / Dark，文档写作日（Light）、夜（Dark） | 作者同意 | 已定 |
+| D-116 | 网页字体从 Inter 换成 Halden（回退 Halden SC、Inter）；字形开关从 Inter 的 `"cv11","ss01"` 改为 `"calt" 1, "kern" 1`，因为这两个开关在 Halden 里会换成双层 a 和圆尾 6、9；`tokens.css` 开头引入 Halden 网页字体 | 作者 12-13「字体可以换」 | 已定（编号与 docs/four-layer-structure 一致） |
 
 ## 发版记录
 

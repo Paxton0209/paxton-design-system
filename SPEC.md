@@ -132,7 +132,7 @@
 
 ## 5. 字体
 
-字体 Inter（`font-family`），开启 `"cv11","ss01"`，字距 0（不用负字距；关键页现状不追改，见第 0 节）；文字与图标或控件同行时，按大写字高居中（Figma 开启 leading trim「Cap height」，CSS 用 `text-box: trim-both cap alphabetic`）；数字读数用 `font-variant-numeric: tabular-nums`。字重只用 400 和 500。不用全大写标题；不出现小于 12px 的界面文字。
+网页字体 Halden（`font-family`，回退 Halden SC、Inter），开启 `"calt" 1, "kern" 1`（2026-12-17 起，见 D-116；此前为 Inter + `"cv11","ss01"`；Figma 现存资产仍为 Inter，另行迁移），字距 0（不用负字距；关键页现状不追改，见第 0 节）；文字与图标或控件同行时，按大写字高居中（Figma 开启 leading trim「Cap height」，CSS 用 `text-box: trim-both cap alphabetic`）；数字读数用 `font-variant-numeric: tabular-nums`。字重只用 400 和 500。不用全大写标题；不出现小于 12px 的界面文字。
 
 **界面字号**（工具、面板、控件）
 
