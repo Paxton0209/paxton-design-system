@@ -22,11 +22,15 @@ macOS 优先使用已安装的 Google Chrome。Linux 的 `audit` 默认保留 `-
 
 `node checks/check-ui.mjs <文件或目录…> [--config checks/ds-check.json]` 支持 color-literal、raw-length、radius、font、duration、banned、middle-dot、tokens-only 八项规则。输出位置为文件:行:列，违规退出 1；同一行或上一行的 `/* ds-allow: 原因 */` 跳过该行检查并汇总理由。默认允许 0，及作为线宽使用的 1px、1.5px、2px；额外长度使用配置中的 allowPx。ignore 支持目录名或相对配置文件的具体路径，tokens 相对配置文件定位。
 
+`node checks/bench.mjs [--old 旧版checks目录]` 是零依赖性能基准：分冷启动与热运行、多轮取中位数，覆盖 200 至 3200 行、长单行、干净与大量违规、中文与 CRLF；给出旧版目录时，对固定种子样例逐一比较 inspect 完整结果，并比较 check-changed 的输出，不设绝对时间阈值。
+
 `selftest.mjs` 使用故意违规的 CSS/HTML、允许注释、合法 tokens、额外长度配置、含网址的 JS 字符串、文字实体、定位和 CLI 退出码进行自测。fixtures/bad.css 与 bad.html 是失败样本，不能作为业务目录的通过标准。工具使用轻量词法和正则扫描，并非完整 CSS/JS AST；JS 只查文字中的间隔点，不解析动态生成的样式，复杂模板需人工复核。
 
 ## 只查本次改动
 
 `node checks/check-changed.mjs --base origin/main [--config FILE] [路径…]` 在产品仓库根目录运行。它把每个改动文件在基准版本和当前版本各检查一遍，只报当前版本新增的问题（按规则、说明和该行文字计数），所以没迁移的关键页里原有的数值不会让 PR 失败，新写的写死数值、颜色和间隔点会。`*.bundle.js`、`*.min.js` 和 `design-system/` 子模块不查。新增的 ds-allow 会单独列出，供作者核对理由。产品 CI 用的就是这个命令。
+
+两边内容都取自已提交的版本（merge base 与 HEAD），不读工作树，未提交的改动不参与检查。ds-allow 与问题一样按理由和该行文字计数，同一理由再加一处也会列出。重命名按 git 默认 50% 相似度识别：以旧路径在 merge base 的内容为基线、按新文件名检查，纯重命名不报，重命名带修改只报修改部分；低于阈值的重命名和复制视为新文件，文件里的问题全部报出。退出码：0 无新增，1 有新增问题，2 参数错误或 base 不可用（找不到、无共同祖先或浅克隆历史不足）。`node --test checks/check-changed.test.mjs` 在临时 Git 仓库里测试这些情况。
 
 ## 渲染检查
 
