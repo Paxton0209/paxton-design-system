@@ -1,5 +1,7 @@
 # Car Display Color Tokens v1.0
 
+> Historical color reference for lib test. Use the [HMI guide](../hmi/README.md) for current component sizes and variable names.
+
 Scope: the center display of the car HMI, in two modes, Light (day) and Dark (night). Figma file lib test (T6kCgDUKJIt2e2TfDSZzp8), variable collections Primitives (raw colors) and Color (semantic). Web colors still follow SPEC section 2, and the web accent stays #1471D6.
 Chinese version: [color-tokens.md](color-tokens.md).
 

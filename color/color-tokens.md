@@ -1,5 +1,7 @@
 # 车机颜色 token v1.0
 
+> 本表记录早期 lib test 的用色。现行组件尺寸和变量名见[车机入口](../hmi/README.md)。
+
 适用范围：车机中控屏，日（Light）、夜（Dark）两个模式。Figma 文件 lib test（T6kCgDUKJIt2e2TfDSZzp8），变量集合 Primitives（原色）和 Color（语义）。网页颜色仍按 SPEC 第 2 节，网页强调色保持 #1471D6。
 英文版：[color-tokens.en.md](color-tokens.en.md)。
 
