@@ -52,11 +52,11 @@ node design-system/checks/audit.mjs --url http://127.0.0.1:8000/studio/ui-draft/
 
 ## 2.1 Figma 与设计稿怎么执行
 
-- [ ] 先读 SPEC 对应任务的章节与 COMPONENTS；车机屏幕遵循 SPEC 的车机分类及产品约束，不把网页字号和布局直接套到车机。
-- [ ] 读取目标 Figma 实时画布：[当前参考文件](https://www.figma.com/design/T6kCgDUKJIt2e2TfDSZzp8/lib-test)，节点定位见 STATUS。访问依赖作者的 Figma 共享权限，与 Claude 账号无关。保留现有组件引用与作者已删除内容，历史截图和数量不证明当前状态。
+- [ ] 网页查 SPEC 和 COMPONENTS。车机查[车机入口](hmi/README.md)指向的 HMI Design Kit，先匹配任务与实例，再读对应的布局、变量和组件说明。
+- [ ] 读取目标文件实时画布，核对主组件、实例覆盖与变量模式。保留作者手调布局及已删除内容。历史截图和数量不能证明当前状态。
 - [ ] 已有明确作者确认依据的手调布局按该确认保留。仅观察到画布内容不能视为作者确认；与 SPEC 冲突或确认依据不明时，保留现状并报告，不自行修改画布或规范。
-- [ ] 网页从 `tokens/tokens.json` 读取语义、值和深色值，映射到 Figma 变量或样式。车机专用值与字号以 SPEC 13.1 的表格为依据，对照 Figma 的 `Color` 变量（规则见 `color/color-tokens.md`）和 `HMI/…` 文字样式；这些专用值暂未收进网页 tokens.json，不自行生成新值或当作网页变量使用。优先复用现有主组件与实例，缺少对应变量或样式时报告具体缺口，不声称已完成绑定。
-- [ ] 交付文件链接、实际修改节点、采用版本，以及适用的浅深主题、尺寸和状态截图；未做的状态写明未验证。网页审计脚本不能直接验收 Figma，必须按规范核对画布中的数值、布局、文字、图标和状态。
+- [ ] 网页从 `tokens/tokens.json` 映射变量或样式。车机按 HMI Design Kit 和对应 Library 的变量、样式与组件属性执行。缺少变量或权限时说明具体缺口。
+- [ ] 按 SPEC 第 1.1 节 实测控件遮挡、交互边界、浅深往返切换。提供实际节点、版本和状态截图，列明未验证状态。网页审计不能代替 Figma 实例核对。
 
 ## 2.2 配图怎么执行
 
@@ -68,7 +68,7 @@ node design-system/checks/audit.mjs --url http://127.0.0.1:8000/studio/ui-draft/
 - [ ] 未经作者确认的新视觉规则只能写成「待定」
 - [ ] 改变量只改 `tokens/tokens.json`，再运行 `node tokens/build-tokens.mjs`；不手改 `tokens.css`
 - [ ] 新决定记进 `DECISIONS.md`（编号接着往下排），当前状态同步到 `STATUS.md`
-- [ ] 本地跑：`node checks/selftest.mjs`、`node checks/check-ui.mjs components gallery.html examples`
+- [ ] 运行 `node tokens/build-tokens.mjs` 并核对生成差异，再运行 `node checks/selftest.mjs`、`node illustrations/check-assets.mjs` 和 `node checks/check-ui.mjs components gallery.html examples`
 - [ ] 按 `.github/pull_request_template.md` 写 PR：改了什么、依据、影响哪些产品、验证
 - [ ] 版本号按 `GOVERNANCE.md`：措辞和误报修复升 PATCH，新增升 MINOR，删除或改名升 MAJOR
 - [ ] 合并和打标签由作者决定；作者明确授权前不执行，授权后可代为执行，并在 PR 中记录授权范围
@@ -121,7 +121,7 @@ CI 的截图、报告和日志在 Actions 运行页的 Artifacts 里，保留 30
 | 规则正文 | `SPEC.md` |
 | 配图组合 / 图片目录 / 源文件 | `illustrations/README.md` / `illustrations/CATALOG.md` / `illustrations/source/` |
 | 组件规格 / 实现 / 全状态 | `COMPONENTS.md` / `components/` / `gallery.html` |
-| 设计数值来源 | 网页：`tokens/tokens.json`（源）→ `tokens/tokens.css`（生成）；车机：SPEC 13.1 与对应 Figma 变量、文字样式 |
+| 设计数值来源 | 网页使用 `tokens/tokens.json` 及生成的 CSS。车机查 [HMI Design Kit 入口](hmi/README.md) |
 | 为什么这么定 | `DECISIONS.md` |
 | 现在做到哪 | `STATUS.md` |
 | 谁能改、怎么发版、怎么升级 | `GOVERNANCE.md` |

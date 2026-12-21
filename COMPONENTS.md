@@ -194,7 +194,7 @@
 
 - 原生 `dialog` 元素，`showModal()`。遮罩 `color-scrim`。
 - 浮起材质 + `shadow-dialog`，`radius-stage`（16），宽 `min(480px, 100vw − 32px)`，内边距 24。
-- 标题 `text-heading`，正文 `text-body` 文字 2，按钮区右对齐、间距 8：主操作按钮在最右（桌面系统惯例），左边是普通或文字按钮。车机相反，主操作在左（SPEC 13.1）。
+- 标题 `text-heading`，正文 `text-body` 文字 2，按钮区右对齐、间距 8：主操作按钮在最右（桌面系统惯例），左边是普通或文字按钮。车机按钮位置按[当前弹窗实例](hmi/README.md)核对。
 - 危险操作的主按钮用 `danger` 填充 + 白字时，先确认对比度 ≥ 4.5；达不到就用普通按钮 + `danger` 文字。
 - Esc 关闭；打开时焦点到第一个可操作元素，关闭后回到触发器；层级 `z-dialog`。
 - 打开：淡入 + `scale .98 → 1`，`motion-menu`。
