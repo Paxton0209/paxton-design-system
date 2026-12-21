@@ -1,6 +1,6 @@
 /* GENERATED from tokens.json by build-tokens.mjs. Do not edit by hand. */
-/* Halden webfonts (Latin plus the 1,200 most used Chinese characters). Full Chinese: add https://paxton0209.github.io/halden/fonts-sc.css */
-@import url("https://paxton0209.github.io/halden/fonts.css");
+/* Halden webfonts (Latin plus the 1,216 common and cockpit Han characters). Full Chinese: add https://paxton0209.github.io/halden/fonts-sc.css */
+@import url("https://paxton0209.github.io/halden/fonts.css?v=1.211");
 /* :root is the default; any element with data-theme switches its subtree. */
 :root,[data-theme=light]{
   --ds-color-canvas:#F3F3F3;
