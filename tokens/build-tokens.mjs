@@ -26,7 +26,7 @@ const compat=[
 ];
 const css=`/* GENERATED from tokens.json by build-tokens.mjs. Do not edit by hand. */
 /* Halden webfonts (Latin plus the 1,216 common and cockpit Han characters). Full Chinese: add https://paxton0209.github.io/halden/fonts-sc.css */
-@import url("https://paxton0209.github.io/halden/fonts.css?v=1.211");
+@import url("https://paxton0209.github.io/halden/fonts.css?v=1.212");
 /* :root is the default; any element with data-theme switches its subtree. */
 :root,[data-theme=light]{
 ${light.join('\n')}
